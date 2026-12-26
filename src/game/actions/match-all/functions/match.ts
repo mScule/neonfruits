@@ -1,10 +1,10 @@
-import { MIN_MATCH_COUNT, type GameBoard, type GameContext } from "@/game";
-import { get } from "@/engine/board";
+import { MIN_MATCH_COUNT, type GameBoard, type GameContext } from "../../../../game";
+import { get } from "../../../../engine/board";
 
 import matchSurroundingHorizontal from "./match-surrounding-horizontal";
 import matchSurroundingVertical from "./match-surrounding-vertical";
 
-import type { Location } from "@/engine";
+import type { Location } from "../../../../engine";
 import type { ClearAction } from "../../clear";
 import type { CountScoreAction } from "../../count-score";
 

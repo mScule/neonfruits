@@ -1,5 +1,5 @@
-import type { Content } from "@/engine";
-import { get, set } from "@/engine/board";
+import type { Content } from "../engine";
+import { get, set } from "../engine/board";
 import type { GameBoard, GameContent } from ".";
 
 export type GameContentSchema = "." | "a" | "o" | "b" | "c";

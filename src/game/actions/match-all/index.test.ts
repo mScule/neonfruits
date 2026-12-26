@@ -1,10 +1,10 @@
-import { createBoard } from "@/engine/board";
-import { type GameContent, type GameContext } from "@/game";
-import { isEqualToSchema, populateBoard } from "@/game/level-reader";
+import { createBoard } from "../../../engine/board";
+import { type GameContent, type GameContext } from "../../../game";
+import { isEqualToSchema, populateBoard } from "../../../game/level-reader";
 import { expect, it, describe } from "vitest";
 import { resolveAction } from "..";
 import type { MatchAllAction } from ".";
-import range from "@/utility/range";
+import range from "../../../utility/range";
 
 function createMockContext(): GameContext {
   const context: GameContext = {

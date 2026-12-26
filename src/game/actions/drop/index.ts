@@ -1,6 +1,6 @@
-import type { ActionImplementation, Location, PayloadAction } from "@/engine";
-import { flip } from "@/engine/board";
-import type { GameContext } from "@/game";
+import type { ActionImplementation, Location, PayloadAction } from "../../../engine";
+import { flip } from "../../../engine/board";
+import type { GameContext } from "../../../game";
 
 // Key
 

@@ -1,4 +1,4 @@
-import type { Action, Board } from "@/engine";
+import type { Action, Board } from "../engine"
 
 export const DEBUG_MODE = false;
 

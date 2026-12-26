@@ -1,11 +1,11 @@
-import { type Content } from "@/engine";
+import { type Content } from "../../../../engine";
 import {
   APPLE_SCORE,
   BANANA_SCORE,
   CHERRY_SCORE,
   ORANGE_SCORE,
-  type GameContent,
-} from "@/game";
+  type GameContent
+} from "../../../../game"
 
 export default function resolveScore(content: Content<GameContent>): number {
   switch (content) {

@@ -1,16 +1,16 @@
-import type { GameBoard, GameContent, GameContext } from "@/game";
+import type { GameBoard, GameContent, GameContext } from "../game";
 import { describe, it, expect } from "vitest";
 import { createBoard, get, set } from "./board";
 import {
   isEqualToSchema,
   populateBoard,
   type GameBoardSchema,
-} from "@/game/level-reader";
-import type { AddAction } from "@/game/actions/add";
+} from "../game/level-reader";
+import type { AddAction } from "../game/actions/add";
 import type { Location } from ".";
-import { resolveAction } from "@/game/actions";
-import type { FlipAction } from "@/game/actions/flip";
-import type { DropAllAction } from "@/game/actions/drop-all";
+import { resolveAction } from "../game/actions";
+import type { FlipAction } from "../game/actions/flip";
+import type { DropAllAction } from "../game/actions/drop-all";
 
 function mockLevel1(): GameBoard {
   const board = createBoard<GameContent>(5, 2);

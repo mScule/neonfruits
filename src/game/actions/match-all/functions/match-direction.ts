@@ -1,8 +1,8 @@
-import type { Location } from "@/engine";
-import { get } from "@/engine/board";
-import type { GameBoard } from "@/game";
+import type { Location } from "../../../../engine";
+import { get } from "../../../../engine/board";
+import type { GameBoard } from "../../../../game";
 
-import FOREVER from "@/utility/forever";
+import FOREVER from "../../../../utility/forever";
 
 export default function matchDirection(
   board: GameBoard,

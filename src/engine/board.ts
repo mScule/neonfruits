@@ -1,8 +1,8 @@
-import createErrorMessage from "@/utility/create-error-message";
-import range from "@/utility/range";
+import createErrorMessage from "../utility/create-error-message";
+import range from "../utility/range";
 
 import type { Board, Content, Location } from ".";
-import isIndexInRangeOf from "@/utility/is-index-in-range-of";
+import isIndexInRangeOf from "../utility/is-index-in-range-of";
 
 export function createBoard<T extends string>(
   height: number,

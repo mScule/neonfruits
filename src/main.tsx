@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import Game from "./Game.tsx";
+import Game from "./App.tsx";
 import GameProvider from "./game/game-provider.tsx";
 
 const root = document.querySelector("#root")!;

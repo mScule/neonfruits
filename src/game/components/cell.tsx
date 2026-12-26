@@ -5,13 +5,13 @@ import {
   isLocationEqual,
   type Action,
   type Location,
-} from "@/engine";
+} from "../../engine";
 
-import { get } from "@/engine/board";
+import { get } from "../../engine/board";
 
-import useGame from "@/game/use-game";
-import type { FlipAction } from "@/game/actions/flip";
-import type { CountScoreAction } from "@/game/actions/count-score";
+import useGame from "../../game/use-game";
+import type { FlipAction } from "../../game/actions/flip";
+import type { CountScoreAction } from "../../game/actions/count-score";
 
 import CellContent from "./cell-content";
 import { type DropAction } from "../actions/drop";

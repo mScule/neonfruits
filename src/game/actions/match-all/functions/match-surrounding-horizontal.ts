@@ -1,9 +1,9 @@
-import type { Location } from "@/engine";
-import { get } from "@/engine/board";
+import type { Location } from "../../../../engine";
+import { get } from "../../../../engine/board";
 
 import matchLeft from "./match-left";
 import matchRight from "./match-right";
-import type { GameBoard } from "@/game";
+import type { GameBoard } from "../../../../game";
 
 export default function matchSurroundingHorizontal(
   board: GameBoard,

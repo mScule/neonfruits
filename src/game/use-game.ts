@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import createErrorMessage from "@/utility/create-error-message";
+import createErrorMessage from "../utility/create-error-message";
 
 import { GameContext } from "./game-provider";
 

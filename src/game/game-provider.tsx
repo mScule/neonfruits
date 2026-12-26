@@ -5,7 +5,7 @@ import {
   type PropsWithChildren,
 } from "react";
 
-import type { Action, Location } from "@/engine";
+import type { Action, Location } from "../engine";
 
 import { resolveAction } from "./actions";
 import type { MatchAllAction } from "./actions/match-all";
@@ -15,8 +15,8 @@ import {
   type GameContext as GameContextType,
 } from ".";
 import { populateBoard, type GameBoardSchema } from "./level-reader";
-import { createBoard } from "@/engine/board";
-import sleep from "@/utility/sleep";
+import { createBoard } from "../engine/board";
+import sleep from "../utility/sleep";
 import type { DropAllAction } from "./actions/drop-all";
 import type { CompositeAction } from "./actions/composite";
 

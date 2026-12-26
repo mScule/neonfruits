@@ -1,8 +1,8 @@
-import type { Action, ActionImplementation, Location } from "@/engine";
-import { flip, get } from "@/engine/board";
-import type { GameContext } from "@/game";
+import type { Action, ActionImplementation, Location } from "../../../engine";
+import { flip, get } from "../../../engine/board";
+import type { GameContext } from "../../../game";
 
-import range from "@/utility/range";
+import range from "../../../utility/range";
 import type { DropAction } from "../drop";
 
 // Key

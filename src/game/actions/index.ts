@@ -1,4 +1,4 @@
-import { createActionResolver } from "@/engine";
+import { createActionResolver } from "../../engine";
 
 import type { GameContext } from "..";
 

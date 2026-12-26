@@ -1,5 +1,5 @@
-import type { ActionImplementation, Action } from "@/engine";
-import type { GameContext } from "@/game";
+import type { ActionImplementation, Action } from "../../../engine";
+import type { GameContext } from "../../../game";
 
 import match from "./functions/match";
 

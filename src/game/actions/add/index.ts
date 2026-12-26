@@ -3,10 +3,10 @@ import type {
   PayloadAction,
   Content,
   Location,
-} from "@/engine";
+} from "../../../engine";
 
-import { set } from "@/engine/board";
-import type { GameContent, GameContext } from "@/game";
+import { set } from "../../../engine/board";
+import type { GameContent, GameContext } from "../../../game";
 
 // Key
 

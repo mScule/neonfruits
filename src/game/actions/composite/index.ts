@@ -1,5 +1,5 @@
-import type { ActionImplementation, Action, PayloadAction } from "@/engine";
-import type { GameContext } from "@/game";
+import type { ActionImplementation, Action, PayloadAction } from "../../../engine";
+import type { GameContext } from "../../../game";
 import { resolveAction } from "..";
 
 // Key

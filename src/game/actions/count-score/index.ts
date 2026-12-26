@@ -1,7 +1,7 @@
-import type { ActionImplementation, Location, PayloadAction } from "@/engine";
-import type { GameContext } from "@/game";
+import type { ActionImplementation, Location, PayloadAction } from "../../../engine";
+import type { GameContext } from "../../../game";
 import resolveScore from "../match-all/functions/resolve-score";
-import { get } from "@/engine/board";
+import { get } from "../../../engine/board";
 
 export const COUNT_SCORE_ACTION = "COUNT_SCORE";
 
