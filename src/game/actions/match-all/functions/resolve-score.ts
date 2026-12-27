@@ -19,5 +19,7 @@ export default function resolveScore(content: Content<GameContent>): number {
       return BANANA_SCORE;
     case "cherry":
       return CHERRY_SCORE;
+    case "rock":
+      return 0;
   }
 }

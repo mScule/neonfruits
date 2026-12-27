@@ -9,6 +9,7 @@ import range from "../../../utility/range";
 function createMockContext(): GameContext {
   const context: GameContext = {
     actions: [],
+    messages: { PENDING_FLIP: null },
     board: createBoard<GameContent>(5, 5),
     moves: 0,
     score: 0,

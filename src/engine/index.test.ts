@@ -103,7 +103,7 @@ describe("add action", () => {
       payload: { location, content: "apple" },
     };
 
-    resolveAction({ score: 0, moves: 0, board, actions: [] }, action);
+    resolveAction({ score: 0, moves: 0, board, actions: [], messages: { PENDING_FLIP: null } }, action);
 
     const cell = get(board, location);
 
@@ -126,7 +126,7 @@ describe("add action", () => {
     ];
 
     for (const action of actions) {
-      resolveAction({ score: 0, moves: 0, board, actions: [] }, action);
+      resolveAction({ score: 0, moves: 0, board, actions: [], messages: { PENDING_FLIP: null } }, action);
 
       const cell = get(board, action.payload.location);
 
@@ -154,7 +154,7 @@ describe("flip action", () => {
       payload: { from: topLeftLocation, to: topRightLocation },
     };
 
-    resolveAction({ score: 0, moves: 0, board: level, actions: [] }, action);
+    resolveAction({ score: 0, moves: 0, board: level, actions: [], messages: { PENDING_FLIP: null } }, action);
 
     // Check flipped position
     topLeft = get(level, topLeftLocation);
@@ -170,6 +170,7 @@ describe("drop action", () => {
       score: 0,
       moves: 0,
       board: mockLevel2(),
+      messages: { PENDING_FLIP: null },
       actions: [],
     };
 
