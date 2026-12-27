@@ -56,6 +56,9 @@ export default function GameProvider({ schema, children }: Props) {
     currentAction: null,
     paused: false,
 
+    messages: {
+      "PENDING_FLIP": null
+    },
     actions: [],
   };
 
@@ -112,8 +115,6 @@ export default function GameProvider({ schema, children }: Props) {
         },
       } as CompositeAction);
     }
-
-    setState({ ...state });
   }
 
   useEffect(() => {

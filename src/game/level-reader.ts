@@ -2,7 +2,7 @@ import type { Content } from "../engine";
 import { get, set } from "../engine/board";
 import type { GameBoard, GameContent } from ".";
 
-export type GameContentSchema = "." | "a" | "o" | "b" | "c";
+export type GameContentSchema = "." | "a" | "o" | "b" | "c" | "r";
 export type GameBoardSchema = GameContentSchema[][];
 
 export function resolveContentSchema(schema: GameContentSchema): Content<GameContent> {
@@ -17,6 +17,8 @@ export function resolveContentSchema(schema: GameContentSchema): Content<GameCon
       return "banana";
     case "c":
       return "cherry";
+    case "r":
+      return "rock";
   }
 }
 

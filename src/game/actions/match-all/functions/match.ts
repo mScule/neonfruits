@@ -8,15 +8,19 @@ import type { Location } from "../../../../engine";
 import type { ClearAction } from "../../clear";
 import type { CountScoreAction } from "../../count-score";
 
-export default function match(context: GameContext, matchBoard: GameBoard, at: Location) {
+export default function match(context: GameContext, matchBoard: GameBoard, at: Location): boolean {
   const base = get(matchBoard, at);
 
   if (!base) {
-    return;
+    return false;
   }
 
   if (base === "empty") {
-    return;
+    return false;
+  }
+
+  if (base === "rock") {
+    return false;
   }
 
   const matches = [at];
@@ -42,7 +46,7 @@ export default function match(context: GameContext, matchBoard: GameBoard, at: L
   const matchCount = matches.length;
 
   if (matchCount < MIN_MATCH_COUNT) {
-    return;
+    return false;
   }
 
   for (const match of matches) {

@@ -18,9 +18,15 @@ export const matchAllAction: ActionImplementation<GameContext, MatchAllAction> =
 ) => {
   const matchBoard = structuredClone(context.board);
 
+  let matches: boolean = false
+
   for (const [row, columns] of context.board.entries()) {
     for (const [column] of columns.entries()) {
-      match(context, matchBoard, { row, column })
+      matches = matches || match(context, matchBoard, { row, column })
     }
+  }
+
+  if (context.messages["PENDING_FLIP"]) {
+    context.messages["PENDING_FLIP"].matches = matches
   }
 };

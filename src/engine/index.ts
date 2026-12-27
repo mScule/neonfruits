@@ -5,6 +5,7 @@ export type ActionImplementation<C = unknown, T extends Action = Action> = (
   action: T
 ) => void;
 export type Action<T = unknown> = { type: T };
+export type Message<K extends string, V> = { key: K, value: V};
 export type PayloadAction<T = unknown, P = unknown> = Action<T> & {
   payload: P;
 };

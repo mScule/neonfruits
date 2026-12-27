@@ -15,6 +15,7 @@ import type { CountScoreAction } from "../../game/actions/count-score";
 
 import CellContent from "./cell-content";
 import { type DropAction } from "../actions/drop";
+import type { PendingFlipStartAction } from "../actions/pending-flip-start";
 
 type Props = {
   location: Location;
@@ -108,8 +109,8 @@ export default function Cell({ location }: Props) {
   const isEmpty = !type || type === "empty";
 
   function flip(from: Location, to: Location) {
-    const action: FlipAction = {
-      type: "FLIP",
+    const action: PendingFlipStartAction = {
+      type: "PENDING_FLIP_START",
       payload: {
         from,
         to,
